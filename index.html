@@ -609,6 +609,39 @@
   .studio-cap i{font-style:normal;font-family:var(--display);font-size:10.5px;letter-spacing:.18em;color:var(--gold);flex:none;padding-top:3px;}
   .studio-note{margin-top:22px;font-size:12.5px;color:var(--muted);display:flex;gap:10px;align-items:flex-start;}
 
+  /* minhwa & hand-drawn */
+  .mh-block{margin-top:64px;padding-top:34px;border-top:1px solid var(--line);}
+  .mh-block h3{
+    font-family:var(--serif);font-size:22px;font-weight:500;letter-spacing:-0.03em;line-height:1.4;
+  }
+  .mh-block h3 span{
+    display:block;font-family:var(--display);font-size:11px;letter-spacing:.26em;text-transform:uppercase;
+    color:var(--terra);margin-bottom:8px;font-weight:500;
+  }
+  .mh-block .sub-lead{font-size:13.5px;color:var(--muted);line-height:1.85;margin-top:12px;max-width:60ch;}
+  .mh-block .sub-lead b{font-weight:500;color:var(--ink-soft);}
+  .mh-grid{display:grid;gap:16px;margin-top:32px;}
+  .mh-item{
+    margin:0;background:var(--paper);border:1px solid var(--line-soft);padding:10px;
+    transition:border-color .35s ease,transform .35s ease;
+  }
+  .mh-item:hover{border-color:var(--gold);transform:translateY(-3px);}
+  .mh-frame{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--sand);}
+  .mh-frame picture{display:block;width:100%;height:100%;}
+  .mh-frame img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .9s ease;}
+  .mh-item:hover .mh-frame img{transform:scale(1.03);}
+  .mh-flag{
+    position:absolute;left:10px;top:10px;
+    background:rgba(28,26,24,.82);color:var(--ivory);
+    font-family:var(--display);font-size:10px;letter-spacing:.2em;text-transform:uppercase;
+    padding:6px 10px;
+  }
+  .mh-cap{display:flex;gap:12px;align-items:flex-start;padding:14px 4px 3px;}
+  .mh-cap .mh-no{font-family:var(--display);font-size:11px;letter-spacing:.18em;color:var(--gold);padding-top:4px;flex:none;}
+  .mh-cap b{display:block;font-family:var(--serif);font-size:15.5px;font-weight:500;letter-spacing:-0.02em;line-height:1.4;}
+  .mh-cap .en{display:block;font-family:var(--display);font-style:italic;font-size:13px;letter-spacing:.02em;color:var(--ink-soft);line-height:1.5;margin-top:3px;}
+  .mh-cap .tx{display:block;font-size:12px;color:var(--muted);line-height:1.65;margin-top:3px;}
+
   /* academy teaser */
   #academy{background:var(--ink);color:var(--ivory);}
   #academy .section-label{color:#B7AC9F;}
@@ -745,6 +778,7 @@
     .cards-3{grid-template-columns:1fr 1fr;}
     .pf-features{grid-template-columns:1fr 1fr;gap:18px;}
     .pf-archive{grid-template-columns:repeat(3,1fr);gap:14px;}
+    .mh-grid{grid-template-columns:repeat(3,1fr);gap:14px;}
     .studio-grid{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));}
     .trust-grid{grid-template-columns:repeat(4,1fr);}
     .trust-cell{padding:30px 20px;}
@@ -775,6 +809,8 @@
     .step .st-no{padding-top:0;margin-bottom:8px;}
     .pf-features{grid-template-columns:repeat(3,1fr);gap:18px;}
     .pf-archive{grid-template-columns:repeat(3,1fr);gap:16px;}
+    .mh-grid{gap:18px;}
+    .mh-block{margin-top:78px;}
     .studio-block{margin-top:78px;}
     .academy-grid{grid-template-columns:1fr 1fr;gap:48px;align-items:center;}
     .contact-grid{grid-template-columns:1.05fr .95fr;gap:48px;}
@@ -1120,10 +1156,73 @@
       </div>
 
       <div class="pf-foot reveal">
-        <p>프린톤 아카이브는 7,000점이 넘습니다. 지금은 대표작 3점과 아카이브 9점, 모두 12점의 오리지널 도안을 먼저 공개합니다. 대표작 쇼케이스는 12점 단위로 순차 확장되며, 공개되지 않은 도안은 요청 시 시즌·카테고리에 맞춰 큐레이션해 보내드립니다. 모든 도안은 리핏·컬러웨이 조정 후 DTP·스크린 나염 출력에 대응합니다.</p>
+        <p>프린톤 아카이브는 7,000점이 넘습니다. 지금은 대표작 3점과 아카이브 9점, 그리고 민화·핸드드로잉 3점까지 모두 15점의 오리지널 작업을 먼저 공개합니다. 대표작 쇼케이스는 12점 단위로 순차 확장되며, 공개되지 않은 도안은 요청 시 시즌·카테고리에 맞춰 큐레이션해 보내드립니다. 모든 도안은 리핏·컬러웨이 조정 후 DTP·스크린 나염 출력에 대응합니다.</p>
         <div class="pf-links">
           <a href="https://www.instagram.com/printone_helen/" target="_blank" rel="noopener">아카이브 더 보기 @printone_helen →</a>
           <a href="https://www.linkedin.com/services/page/994a52349386a5a3a9/" target="_blank" rel="noopener">LinkedIn 업무서비스 →</a>
+        </div>
+      </div>
+
+      <!-- MINHWA & HAND-DRAWN — 혜령님 본인 작업 3점 (화병도 · 손그림 플로럴 리핏 · 창작민화 자화상 도안).
+           학생·수업 작업물(어울림, 화실 수업작)은 이 블록에 넣지 않습니다. -->
+      <div class="mh-block" id="minhwa">
+        <div class="reveal">
+          <h3><span>Minhwa &amp; Hand-drawn</span>민화 · 핸드드로잉</h3>
+          <p class="sub-lead">서피스 패턴과 함께 이어 온 민화와 손그림 작업입니다. 민화공모전 수상작 <b>화병도</b>, 트레이싱지 위에 손으로 직접 그린 플로럴 리핏, 그리고 창작민화 자화상 도안을 소개합니다.</p>
+        </div>
+
+        <div class="mh-grid">
+          <figure class="mh-item reveal">
+            <div class="mh-frame">
+              <picture>
+                <source srcset="assets/minhwa-hwabyeongdo.webp" type="image/webp">
+                <img src="assets/minhwa-hwabyeongdo.jpg" alt="분홍 바탕에 연꽃과 모란 등 여러 꽃을 꽂은 화병과 문방구를 정교하게 채색한 민화 화병도" width="772" height="1344" loading="lazy" decoding="async">
+              </picture>
+              <span class="mh-flag">Minhwa Contest Winner</span>
+            </div>
+            <figcaption class="mh-cap">
+              <span class="mh-no">MH 01</span>
+              <span>
+                <b>화병도</b>
+                <span class="en">Hwabyeongdo · Minhwa Contest Winner</span>
+                <span class="tx">화병도 · 민화공모전 수상작</span>
+              </span>
+            </figcaption>
+          </figure>
+
+          <figure class="mh-item reveal">
+            <div class="mh-frame">
+              <picture>
+                <source srcset="assets/handdrawn-floral-repeat.webp" type="image/webp">
+                <img src="assets/handdrawn-floral-repeat.jpg" alt="트레이싱지 위에 연꽃과 연밥, 잎을 리핏으로 손으로 직접 그린 플로럴 드로잉" width="1482" height="1500" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <figcaption class="mh-cap">
+              <span class="mh-no">MH 02</span>
+              <span>
+                <b>손그림 플로럴 리핏</b>
+                <span class="en">Hand-drawn Floral Repeat</span>
+                <span class="tx">트레이싱지 위에 손으로 직접 그린 오리지널 플로럴 리핏 드로잉</span>
+              </span>
+            </figcaption>
+          </figure>
+
+          <figure class="mh-item reveal">
+            <div class="mh-frame">
+              <picture>
+                <source srcset="assets/minhwa-linework-study.webp" type="image/webp">
+                <img src="assets/minhwa-linework-study.jpg" alt="화관을 쓴 인물의 얼굴을 섬세한 선으로 그린 창작민화 자화상 선화 도안" width="804" height="1370" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <figcaption class="mh-cap">
+              <span class="mh-no">MH 03</span>
+              <span>
+                <b>창작민화 자화상 도안</b>
+                <span class="en">Contemporary Minhwa Linework Study</span>
+                <span class="tx">현대 창작민화 선화 도안 작업 — 자화상</span>
+              </span>
+            </figcaption>
+          </figure>
         </div>
       </div>
 
@@ -1184,7 +1283,7 @@
             <a class="btn btn-light" href="course.html">과정 자세히 보기 <span class="arrow">→</span></a>
             <a class="btn btn-outline" href="https://docs.google.com/forms/d/e/1FAIpQLScZDVhIdE70HWI1mKrDBPxkhOmyzR5zYFnyNaizmjZsw3YFzg/viewform" target="_blank" rel="noopener">수강 신청서 작성</a>
           </div>
-          <p class="academy-note">· 정원 12명 소수정예 · 개강일은 추후 공지 · 정원이 차면 마감됩니다.</p>
+          <p class="academy-note">· 정원 12명 소수정예 · 온·오프라인 상시 신청 가능 · 정원이 차면 마감됩니다.</p>
         </div>
 
         <dl class="academy-facts reveal">
