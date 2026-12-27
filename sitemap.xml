@@ -1,15 +1,88 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://printone-studio.github.io/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://printone-studio.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://printone-studio.github.io/"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://printone-studio.github.io/course.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://printone-studio.github.io/course.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://printone-studio.github.io/course.html"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://printone-studio.github.io/profile/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://printone-studio.github.io/profile/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://printone-studio.github.io/en/profile/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://printone-studio.github.io/profile/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://printone-studio.github.io/en/profile/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://printone-studio.github.io/profile/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://printone-studio.github.io/en/profile/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://printone-studio.github.io/profile/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://printone-studio.github.io/services/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://printone-studio.github.io/services/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://printone-studio.github.io/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://printone-studio.github.io/services/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://printone-studio.github.io/en/services/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://printone-studio.github.io/services/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://printone-studio.github.io/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://printone-studio.github.io/services/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://printone-studio.github.io/journal/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://printone-studio.github.io/journal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://printone-studio.github.io/journal/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://printone-studio.github.io/journal/2026-12-27-remote-textile-design-collaboration-colorway-standards/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://printone-studio.github.io/journal/2026-12-27-remote-textile-design-collaboration-colorway-standards/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://printone-studio.github.io/journal/2026-12-27-remote-textile-design-collaboration-colorway-standards/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://printone-studio.github.io/journal/2026-12-27-minhwa-motif-modern-surface-pattern-design/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://printone-studio.github.io/journal/2026-12-27-minhwa-motif-modern-surface-pattern-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://printone-studio.github.io/journal/2026-12-27-minhwa-motif-modern-surface-pattern-design/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://printone-studio.github.io/journal/2026-12-27-ai-to-mill-textile-print-production-workflow/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://printone-studio.github.io/journal/2026-12-27-ai-to-mill-textile-print-production-workflow/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://printone-studio.github.io/journal/2026-12-27-ai-to-mill-textile-print-production-workflow/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>
