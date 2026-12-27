@@ -15,7 +15,7 @@ PRINTONE 공식 사이트: **https://printone-studio.github.io/**
 | sitemap | https://printone-studio.github.io/sitemap.xml |
 | robots.txt | https://printone-studio.github.io/robots.txt |
 
-sitemap 에는 현재 11개 URL(홈, `course.html`, `/profile/`, `/en/profile/`, `/services/`, `/en/services/`, `/journal/`, 저널 기사 3편)이 들어 있고, 새 기사가 발행되면 자동으로 갱신됩니다.
+sitemap 에는 현재 10개 URL(홈, `course.html`, `/profile/`, `/en/profile/`, `/services/`, `/en/services/`, `/journal/`, 저널 기사 3편)이 들어 있고, 새 기사가 발행되면 자동으로 갱신됩니다.
 
 ---
 
