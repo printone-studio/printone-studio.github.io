@@ -84,6 +84,7 @@ NAV_KO = [
     ("/", "홈", "home"),
     ("/profile/", "프로필", "profile"),
     ("/services/", "서비스", "services"),
+    ("/report/", "패턴 리포트", "report"),
     ("/journal/", "저널", "journal"),
     ("/course.html", "아카데미", "academy"),
     ("/#contact", "문의", "contact"),
@@ -889,6 +890,7 @@ def build_sitemap(posts: list[dict]) -> str:
         )
 
     add("/", {"ko": "/", "x-default": "/"}, _git_lastmod("index.html"), "weekly", "1.0")
+    add("/report/", {"ko": "/report/", "x-default": "/report/"}, _git_lastmod("report/index.html"), "monthly", "0.9")
     add("/course.html", {"ko": "/course.html", "x-default": "/course.html"}, _git_lastmod("course.html"), "weekly", "0.8")
     add(
         "/profile/",
