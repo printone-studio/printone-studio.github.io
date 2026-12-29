@@ -5,15 +5,23 @@
     <loc>https://printone-studio.github.io/</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://printone-studio.github.io/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://printone-studio.github.io/"/>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://printone-studio.github.io/report/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://printone-studio.github.io/report/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://printone-studio.github.io/report/"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://printone-studio.github.io/course.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://printone-studio.github.io/course.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://printone-studio.github.io/course.html"/>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -22,7 +30,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://printone-studio.github.io/profile/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://printone-studio.github.io/en/profile/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://printone-studio.github.io/profile/"/>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -40,7 +48,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://printone-studio.github.io/services/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://printone-studio.github.io/en/services/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://printone-studio.github.io/services/"/>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -57,7 +65,7 @@
     <loc>https://printone-studio.github.io/journal/</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://printone-studio.github.io/journal/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://printone-studio.github.io/journal/"/>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
