@@ -61,10 +61,10 @@ OFFICIAL_KO = (
 )
 
 INQUIRY_MAIL = (
-    "mailto:colorosah@gmail.com?subject=%5BPRINTONE%5D%20"
+    "mailto:printonesurface@gmail.com?subject=%5BPRINTONE%5D%20"
     "%EB%B9%84%EB%8C%80%EB%A9%B4%20%EB%8F%84%EC%95%88%20%EC%9D%98%EB%A2%B0%20%EB%AC%B8%EC%9D%98"
 )
-INQUIRY_MAIL_EN = "mailto:colorosah@gmail.com?subject=%5BPRINTONE%5D%20Remote%20Textile%20Print%20Inquiry"
+INQUIRY_MAIL_EN = "mailto:printonesurface@gmail.com?subject=%5BPRINTONE%5D%20Remote%20Textile%20Print%20Inquiry"
 
 FAVICON = (
     "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E"
@@ -96,7 +96,7 @@ NAV_EN = [
     ("/en/report/", "Pattern Report", "report"),
     ("/journal/", "Journal", "journal"),
     ("/course.html", "Academy", "academy"),
-    ("mailto:colorosah@gmail.com", "Contact", "contact"),
+    ("mailto:printonesurface@gmail.com", "Contact", "contact"),
 ]
 
 
@@ -121,7 +121,7 @@ def org_obj() -> dict:
             "원단별 칼라매칭, AI 시안 → 공장 납품용 생산 파일 48시간 전환(AI-to-Mill)을 비대면으로 제공합니다."
         ),
         "founder": {"@id": SITE + "/#person"},
-        "email": "mailto:colorosah@gmail.com",
+        "email": "mailto:printonesurface@gmail.com",
         "areaServed": {"@type": "Text", "name": "Worldwide (remote)"},
         "sameAs": [LINKEDIN_PERSON, LINKEDIN_SERVICES, INSTAGRAM],
     }
@@ -138,7 +138,7 @@ def person_obj() -> dict:
         "중앙대학교 섬유공예 학사 · 홍익대학교 색채학 석사. 대면 근무 없이 비대면 글로벌 파트너십·원격 도안 의뢰·라이선싱으로 일합니다.",
         "url": SITE + "/profile/",
         "image": HERO_IMAGE,
-        "email": "mailto:colorosah@gmail.com",
+        "email": "mailto:printonesurface@gmail.com",
         "nationality": "KR",
         "knowsLanguage": ["ko", "en"],
         "worksFor": {"@id": SITE + "/#organization"},
@@ -247,7 +247,7 @@ def header_html(lang: str, active: str) -> str:
 
 def footer_html(lang: str) -> str:
     if lang == "ko":
-        links = f'''        <a href="mailto:colorosah@gmail.com">이메일</a>
+        links = f'''        <a href="mailto:printonesurface@gmail.com">이메일</a>
         <a href="{LINKEDIN_PERSON}" target="_blank" rel="noopener">LinkedIn</a>
         <a href="{LINKEDIN_SERVICES}" target="_blank" rel="noopener">LinkedIn 업무서비스</a>
         <a href="{INSTAGRAM}" target="_blank" rel="noopener">Instagram @printone_helen</a>
@@ -261,7 +261,7 @@ def footer_html(lang: str) -> str:
             "2013년 '마루' 창립 → 2017년 '프린톤(PRINTONE)' 사명 변경 · 중앙대학교 섬유공예 학사 · 홍익대학교 색채학 석사."
         )
     else:
-        links = f'''        <a href="mailto:colorosah@gmail.com">Email</a>
+        links = f'''        <a href="mailto:printonesurface@gmail.com">Email</a>
         <a href="{LINKEDIN_PERSON}" target="_blank" rel="noopener">LinkedIn</a>
         <a href="{LINKEDIN_SERVICES}" target="_blank" rel="noopener">LinkedIn Services</a>
         <a href="{INSTAGRAM}" target="_blank" rel="noopener">Instagram @printone_helen</a>
@@ -621,7 +621,7 @@ def render_article(post: dict, newer: dict | None, older: dict | None) -> str:
     related_items = [
         ("/services/", "서비스", "텍스타일 프린트 디자인 서비스", "AI-to-Mill 48시간 전환 · 리피트·컬러웨이 · 도수분리 · 민화 문양 · 아카이브 라이선싱"),
         ("/profile/", "프로필", "김혜령 (Helen Kim) · 프린톤 대표", "20년 경력 텍스타일 프린트 디자이너 · 중앙대 섬유공예 학사 · 홍익대 색채학 석사"),
-        (INQUIRY_MAIL, "문의", "비대면 도안 의뢰 문의", "레퍼런스·시즌·아이템을 이메일로 보내 주시면 방향과 견적을 안내합니다 · colorosah@gmail.com"),
+        (INQUIRY_MAIL, "문의", "비대면 도안 의뢰 문의", "레퍼런스·시즌·아이템을 이메일로 보내 주시면 방향과 견적을 안내합니다 · printonesurface@gmail.com"),
     ]
     related_html = "".join(
         f'<a class="related-link" href="{href}"><small>{label}</small><b>{t}</b><span>{d}</span></a>'
@@ -707,7 +707,7 @@ def render_article(post: dict, newer: dict | None, older: dict | None) -> str:
         <div class="author-links">
           <a href="/profile/">프로필 보기 →</a>
           <a href="/services/">서비스 보기 →</a>
-          <a href="mailto:colorosah@gmail.com">colorosah@gmail.com</a>
+          <a href="mailto:printonesurface@gmail.com">printonesurface@gmail.com</a>
         </div>
       </div>
     </aside>
@@ -846,7 +846,7 @@ def render_journal_index(posts: list[dict]) -> str:
       </div>
       <p class="j-foot-note">
         모든 글은 김혜령 (Helen Kim) · 프린톤(PRINTONE)이 직접 작성합니다. 인용 시 출처(PRINTONE 프린톤 / 김혜령 Helen Kim)와 원문 링크를 함께 표기해 주세요.
-        기사 주제 제안이나 협업 문의는 <a href="mailto:colorosah@gmail.com">colorosah@gmail.com</a>으로 보내 주세요.
+        기사 주제 제안이나 협업 문의는 <a href="mailto:printonesurface@gmail.com">printonesurface@gmail.com</a>으로 보내 주세요.
       </p>
     </div>
   </section>
