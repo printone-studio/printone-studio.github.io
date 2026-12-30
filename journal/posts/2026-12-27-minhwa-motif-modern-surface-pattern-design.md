@@ -1,13 +1,13 @@
 ---
 title: 한국 민화 문양을 현대 서피스 패턴으로: 전통 모티브를 리핏과 컬러웨이로 번역하기
-description: 민화의 선과 여백, 상징을 그대로 복제하는 대신 현대 텍스타일 프린트의 문법 — 반복 구조, 스케일, 컬러웨이, 도수분리 — 으로 번역하는 방법. 화병도·손그림 플로럴 리핏·창작민화 선화 작업까지 프린톤(PRINTONE) 김혜령의 민화·핸드드로잉 작업 과정을 정리합니다.
+description: 민화의 선과 여백, 상징을 그대로 복제하는 대신 현대 텍스타일 프린트의 문법 — 반복 구조, 스케일, 컬러웨이, 도수분리 — 으로 번역하는 방법. 화병도·손그림 플로럴 리핏·창작민화 선화 작업까지 프린톤(PRINTONE)의 민화·핸드드로잉 작업 과정을 정리합니다.
 date: 2026-12-27
 updated: 2026-12-27
 category: Minhwa & Heritage
 tags: [민화, 전통 문양, 서피스 패턴, 텍스타일 프린트, 핸드드로잉, 컬러웨이, 오방색]
 reading_time: 9
 image: assets/minhwa-hwabyeongdo.jpg
-image_alt: 민화공모전 수상작 화병도 — 프린톤 PRINTONE 김혜령의 민화 작업
+image_alt: 민화공모전 수상작 화병도 — 프린톤 PRINTONE의 민화 작업
 ---
 
 ## 민화가 텍스타일과 잘 맞는 이유
@@ -74,7 +74,7 @@ image_alt: 민화공모전 수상작 화병도 — 프린톤 PRINTONE 김혜령�
 
 - **화병도** — 민화공모전 수상작. 화병에 꽂힌 화초를 주제로 한 정물 구성으로, 민화의 선과 여백을 살린 작업입니다.
 - **손그림 플로럴 리핏** — 트레이싱지 위에 손으로 직접 그린 오리지널 플로럴 리핏 드로잉.
-- **창작민화 자화상 도안** — 현대 창작민화의 선화 작업으로, 인물을 민화의 선법으로 풀어낸 도안.
+- **창작민화 인물 도안** — 현대 창작민화의 선화 작업으로, 인물을 민화의 선법으로 풀어낸 도안.
 
 ## 브랜드가 민화 협업을 의뢰할 때 체크리스트
 
@@ -89,10 +89,10 @@ image_alt: 민화공모전 수상작 화병도 — 프린톤 PRINTONE 김혜령�
 
 민화는 원래 반복되고, 되풀이되어 사람들 곁에 머문 그림입니다. 그래서 민화 문양은 리핏과 컬러웨이라는 텍스타일의 문법과 닮아 있습니다. 상징을 읽고, 직접 그린 선을 살리고, 반복과 색을 텍스타일의 언어로 번역할 때 — 민화는 박물관의 그림이 아니라 오늘 입고 쓰는 패턴이 됩니다.
 
-프린톤(PRINTONE)은 민화·전통 문양을 현대 서피스 패턴으로 재해석한 도안 제작과 7,000점 아카이브 라이선싱을 비대면으로 제공합니다. 협업 문의는 이메일([printonesurface@gmail.com](mailto:printonesurface@gmail.com))이나 [LinkedIn 업무서비스](https://www.linkedin.com/services/page/994a52349386a5a3a9/)로 보내 주세요.
+프린톤(PRINTONE)은 민화·전통 문양을 현대 서피스 패턴으로 재해석한 도안 제작과 7,000점 아카이브 라이선싱을 비대면으로 제공합니다. 협업 문의는 이메일([printonesurface@gmail.com](mailto:printonesurface@gmail.com))로 보내 주세요.
 
 ## English Summary
 
 **Translating Korean minhwa motifs into modern surface patterns.** Minhwa (Korean folk painting) was originally made to decorate everyday objects — folding screens, wrapping cloths, furniture — so it already carries decoration, symbolism, repeating motifs and a rhythm of negative space: exactly what surface pattern design needs. The goal is not to copy a historical painting onto fabric, but to translate it into textile grammar.
 
-At PRINTONE (프린톤), Helen Kim (김혜령), a textile print designer with 20+ years of experience, begins by reading the symbolism (peony, lotus, fish, birds, clouds, rocks), then creates original hand-drawn linework on tracing paper rather than reproducing a specific work. Motifs are mapped onto repeat structures — half-drop and scattered repeats for florals, all-over repeats for folding-screen compositions, borders for wrapping-cloth patterns, engineered placement for still-life subjects — and colored through traditional five-direction color sensibilities refined into contemporary palettes with limited spot colors. The workflow runs from hand drawing to scanning, layered Photoshop separation, repeat engineering, spot-color separation, fabric proofing and 200–300 dpi production files. Remote inquiries: [printonesurface@gmail.com](mailto:printonesurface@gmail.com) · [PRINTONE Services](/en/services/).
+PRINTONE (프린톤), a textile print design studio, begins by reading the symbolism (peony, lotus, fish, birds, clouds, rocks), then creates original hand-drawn linework on tracing paper rather than reproducing a specific work. Motifs are mapped onto repeat structures — half-drop and scattered repeats for florals, all-over repeats for folding-screen compositions, borders for wrapping-cloth patterns, engineered placement for still-life subjects — and colored through traditional five-direction color sensibilities refined into contemporary palettes with limited spot colors. The workflow runs from hand drawing to scanning, layered Photoshop separation, repeat engineering, spot-color separation, fabric proofing and 200–300 dpi production files. Remote inquiries: [printonesurface@gmail.com](mailto:printonesurface@gmail.com) · [PRINTONE Services](/en/services/).

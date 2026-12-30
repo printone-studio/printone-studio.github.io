@@ -49,14 +49,11 @@ JOURNAL_DIR = REPO_ROOT / "journal"
 # ---------------------------------------------------------------------------
 # 공용 데이터 (브랜드·콘텐츠 확정 사항)
 # ---------------------------------------------------------------------------
-LINKEDIN_PERSON = "https://www.linkedin.com/in/%ED%98%9C%EB%A0%B9-%EA%B9%80-62518253/"
-LINKEDIN_SERVICES = "https://www.linkedin.com/services/page/994a52349386a5a3a9/"
-INSTAGRAM = "https://www.instagram.com/printone_helen/"
 COURSE_FORM = "https://docs.google.com/forms/d/e/1FAIpQLScZDVhIdE70HWI1mKrDBPxkhOmyzR5zYFnyNaizmjZsw3YFzg/viewform"
 HERO_IMAGE = SITE + "/assets/hero-fabric-swatches.jpg"
 
 OFFICIAL_KO = (
-    "김혜령 (Helen Kim) · 프린톤(PRINTONE) 대표 · 20년 경력 텍스타일 프린트 디자이너 "
+    "프린톤(PRINTONE) · 2013년에 시작한 텍스타일 프린트 디자인 스튜디오 "
     "(DTP·나염 도수분리, 리피트·컬러웨이, 민화 문양, 7,000점 아카이브)"
 )
 
@@ -82,7 +79,7 @@ FONTS_LINK = (
 
 NAV_KO = [
     ("/", "홈", "home"),
-    ("/profile/", "프로필", "profile"),
+    ("/profile/", "스튜디오", "profile"),
     ("/services/", "서비스", "services"),
     ("/report/", "패턴 리포트", "report"),
     ("/journal/", "저널", "journal"),
@@ -91,7 +88,7 @@ NAV_KO = [
 ]
 NAV_EN = [
     ("/", "Home", "home"),
-    ("/en/profile/", "Profile", "profile"),
+    ("/en/profile/", "Studio", "profile"),
     ("/en/services/", "Services", "services"),
     ("/en/report/", "Pattern Report", "report"),
     ("/journal/", "Journal", "journal"),
@@ -115,62 +112,13 @@ def org_obj() -> dict:
         "image": HERO_IMAGE,
         "foundingDate": "2013",
         "description": (
-            "프린톤(PRINTONE)은 김혜령(Helen Kim)이 이끄는 텍스타일 프린트·서피스 패턴 디자인 스튜디오입니다. "
+            "프린톤(PRINTONE)은 텍스타일 프린트·서피스 패턴 디자인 스튜디오입니다. "
             "2013년 '마루'로 창립해 2017년 '프린톤(PRINTONE)'으로 사명을 바꿨습니다. "
             "DTP·나염 도수분리, 리피트·컬러웨이, 민화 문양, 7,000점 오리지널 패턴 아카이브 라이선싱, "
             "원단별 칼라매칭, AI 시안 → 공장 납품용 생산 파일 48시간 전환(AI-to-Mill)을 비대면으로 제공합니다."
         ),
-        "founder": {"@id": SITE + "/#person"},
         "email": "mailto:printonesurface@gmail.com",
         "areaServed": {"@type": "Text", "name": "Worldwide (remote)"},
-        "sameAs": [LINKEDIN_PERSON, LINKEDIN_SERVICES, INSTAGRAM],
-    }
-
-
-def person_obj() -> dict:
-    return {
-        "@type": "Person",
-        "@id": SITE + "/#person",
-        "name": "김혜령",
-        "alternateName": ["Helen Kim", "김혜령 (Helen Kim)", "프린톤 김혜령", "PRINTONE 김혜령"],
-        "jobTitle": "프린톤(PRINTONE) 대표 · 텍스타일 프린트 디자이너",
-        "description": OFFICIAL_KO + ". 2013년 '마루'로 시작해 2017년 사명을 '프린톤(PRINTONE)'으로 변경. "
-        "중앙대학교 섬유공예 학사 · 홍익대학교 색채학 석사. 대면 근무 없이 비대면 글로벌 파트너십·원격 도안 의뢰·라이선싱으로 일합니다.",
-        "url": SITE + "/profile/",
-        "image": HERO_IMAGE,
-        "email": "mailto:printonesurface@gmail.com",
-        "nationality": "KR",
-        "knowsLanguage": ["ko", "en"],
-        "worksFor": {"@id": SITE + "/#organization"},
-        "founder": {"@id": SITE + "/#organization"},
-        "alumniOf": [
-            {"@type": "CollegeOrUniversity", "name": "중앙대학교", "department": "섬유공예", "degree": "학사"},
-            {"@type": "CollegeOrUniversity", "name": "홍익대학교", "department": "색채학", "degree": "석사"},
-        ],
-        "knowsAbout": [
-            "텍스타일 프린트 디자인",
-            "서피스 패턴 디자인",
-            "Textile Print Design",
-            "Surface Pattern Design",
-            "DTP 도수분리",
-            "나염 도수분리",
-            "Color Separation",
-            "리피트",
-            "Repeat",
-            "컬러웨이",
-            "Colorway",
-            "원단 칼라매칭",
-            "민화 문양",
-            "Minhwa Motif",
-            "패턴 라이선싱",
-            "AI 시안 → 공장 납품용 생산 파일 전환",
-            "AI-to-Mill Production Conversion",
-            "AI-to-Mill Production Ready (48h)",
-            "AI 텍스타일 도수분리",
-            "심리스 리핏 구조화",
-            "팬톤 TCX 칼라매칭",
-        ],
-        "sameAs": [LINKEDIN_PERSON, LINKEDIN_SERVICES, INSTAGRAM],
     }
 
 
@@ -183,8 +131,8 @@ def blog_obj() -> dict:
         "url": SITE + "/journal/",
         "inLanguage": "ko",
         "publisher": {"@id": SITE + "/#organization"},
-        "author": {"@id": SITE + "/#person"},
-        "description": "프린톤(PRINTONE) 김혜령이 텍스타일 프린트·서피스 패턴·AI-to-Mill 생산 파일·컬러웨이·민화 문양에 대해 쓰는 전문 칼럼.",
+        "author": {"@id": SITE + "/#organization"},
+        "description": "프린톤(PRINTONE)이 텍스타일 프린트·서피스 패턴·AI-to-Mill 생산 파일·컬러웨이·민화 문양에 대해 쓰는 전문 칼럼.",
     }
 
 
@@ -248,36 +196,30 @@ def header_html(lang: str, active: str) -> str:
 def footer_html(lang: str) -> str:
     if lang == "ko":
         links = f'''        <a href="mailto:printonesurface@gmail.com">이메일</a>
-        <a href="{LINKEDIN_PERSON}" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="{LINKEDIN_SERVICES}" target="_blank" rel="noopener">LinkedIn 업무서비스</a>
-        <a href="{INSTAGRAM}" target="_blank" rel="noopener">Instagram @printone_helen</a>
-        <a href="/profile/">프로필</a>
+        <a href="/profile/">스튜디오</a>
         <a href="/services/">서비스</a>
         <a href="/journal/">PRINTONE DESIGN JOURNAL</a>
         <a href="/course.html">6개월 정규과정</a>
-        <a href="/en/profile/">English Profile</a>'''
+        <a href="/en/profile/">English</a>'''
         note = (
-            "© 2026 PRINTONE 프린톤. 김혜령 (Helen Kim) · 프린톤(PRINTONE) 대표 · 20년 경력 텍스타일 프린트 디자이너 공식 허브.<br>"
-            "2013년 '마루' 창립 → 2017년 '프린톤(PRINTONE)' 사명 변경 · 중앙대학교 섬유공예 학사 · 홍익대학교 색채학 석사."
+            "© 2026 PRINTONE 프린톤. 텍스타일 프린트 디자인 스튜디오.<br>"
+            "2013년 '마루'로 시작해 2017년 '프린톤(PRINTONE)'이 되었습니다."
         )
     else:
         links = f'''        <a href="mailto:printonesurface@gmail.com">Email</a>
-        <a href="{LINKEDIN_PERSON}" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="{LINKEDIN_SERVICES}" target="_blank" rel="noopener">LinkedIn Services</a>
-        <a href="{INSTAGRAM}" target="_blank" rel="noopener">Instagram @printone_helen</a>
-        <a href="/en/profile/">Profile</a>
+        <a href="/en/profile/">Studio</a>
         <a href="/en/services/">Services</a>
         <a href="/journal/">Design Journal</a>
         <a href="/course.html">6-Month Course</a>
         <a href="/profile/">한국어</a>'''
         note = (
-            "© 2026 PRINTONE. Helen Kim (김혜령) · Director, PRINTONE (프린톤) · Textile Print &amp; Surface Pattern Designer.<br>"
-            "Founded 2013 as MARU → renamed PRINTONE in 2017 · B.A. in Textile Crafts, Chung-Ang University · M.A. in Color Studies, Hongik University."
+            "© 2026 PRINTONE. Textile print design studio.<br>"
+            "Founded in 2013 as MARU, PRINTONE since 2017."
         )
     return f'''<footer>
   <div class="wrap">
     <div class="footer-top">
-      <div class="footer-brand">PRINTONE <span>프린톤 · 김혜령 Helen Kim · 텍스타일 프린트 &amp; 서피스 패턴 디자인</span></div>
+      <div class="footer-brand">PRINTONE <span>프린톤 · 텍스타일 프린트 &amp; 서피스 패턴 디자인</span></div>
       <div class="footer-links">
 {links}
       </div>
@@ -296,7 +238,7 @@ def head_html(
     og_type: str = "website",
     keywords: str = "",
     image: str = HERO_IMAGE,
-    image_alt: str = "자개·연꽃 패턴을 실제 원단에 출력한 샘플과 포토샵 작업 화면 — 프린톤 PRINTONE 김혜령",
+    image_alt: str = "자개·연꽃 패턴을 실제 원단에 출력한 샘플과 포토샵 작업 화면 — 프린톤 PRINTONE",
     alternates: list[tuple[str, str]] | None = None,
     article_meta: dict | None = None,
     jsonld: list[dict] | None = None,
@@ -315,7 +257,7 @@ def head_html(
             f'\n<meta property="article:published_time" content="{article_meta["date"]}">'
             f'\n<meta property="article:modified_time" content="{article_meta.get("updated") or article_meta["date"]}">'
             f'\n<meta property="article:section" content="{html.escape(article_meta.get("category", ""), quote=True)}">'
-            f'\n<meta property="article:author" content="김혜령 (Helen Kim) · 프린톤 PRINTONE">'
+            f'\n<meta property="article:author" content="프린톤 PRINTONE">'
         )
     ld = ("\n" + jsonld_script(jsonld)) if jsonld else ""
     return f'''<!DOCTYPE html>
@@ -325,7 +267,7 @@ def head_html(
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(description, quote=True)}">{kw_tag}
-<meta name="author" content="김혜령 (Helen Kim) · PRINTONE 프린톤">
+<meta name="author" content="PRINTONE 프린톤">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#FAF7F2">
 <link rel="canonical" href="{canonical}">
@@ -565,7 +507,6 @@ def render_article(post: dict, newer: dict | None, older: dict | None) -> str:
 
     graph = [
         org_obj(),
-        person_obj(),
         blog_obj(),
         {
             "@type": "Article",
@@ -578,7 +519,7 @@ def render_article(post: dict, newer: dict | None, older: dict | None) -> str:
             "inLanguage": "ko",
             "url": url,
             "mainEntityOfPage": {"@type": "WebPage", "@id": url},
-            "author": {"@id": SITE + "/#person"},
+            "author": {"@id": SITE + "/#organization"},
             "publisher": {"@id": SITE + "/#organization"},
             "image": [image_abs],
             "articleSection": post["category"],
@@ -620,7 +561,7 @@ def render_article(post: dict, newer: dict | None, older: dict | None) -> str:
 
     related_items = [
         ("/services/", "서비스", "텍스타일 프린트 디자인 서비스", "AI-to-Mill 48시간 전환 · 리피트·컬러웨이 · 도수분리 · 민화 문양 · 아카이브 라이선싱"),
-        ("/profile/", "프로필", "김혜령 (Helen Kim) · 프린톤 대표", "20년 경력 텍스타일 프린트 디자이너 · 중앙대 섬유공예 학사 · 홍익대 색채학 석사"),
+        ("/profile/", "스튜디오", "프린톤 스튜디오", "2013년에 시작한 텍스타일 프린트 디자인 스튜디오"),
         (INQUIRY_MAIL, "문의", "비대면 도안 의뢰 문의", "레퍼런스·시즌·아이템을 이메일로 보내 주시면 방향과 견적을 안내합니다 · printonesurface@gmail.com"),
     ]
     related_html = "".join(
@@ -646,7 +587,7 @@ def render_article(post: dict, newer: dict | None, older: dict | None) -> str:
         description=post["description"],
         canonical=url,
         og_type="article",
-        keywords=", ".join(post["tags"]) + ", 프린톤, PRINTONE, 김혜령, Helen Kim, 텍스타일 프린트 디자이너",
+        keywords=", ".join(post["tags"]) + ", 프린톤, PRINTONE, 텍스타일 프린트 디자이너",
         image=image_abs,
         image_alt=post["image_alt"],
         alternates=[("ko", url), ("x-default", url)],
@@ -673,7 +614,7 @@ def render_article(post: dict, newer: dict | None, older: dict | None) -> str:
     <h1>{html.escape(post["title"])}</h1>
     <p class="article-dek">{html.escape(post["description"])}</p>
     <div class="article-meta">
-      <span>김혜령 (Helen Kim) · 프린톤(PRINTONE) 대표</span>
+      <span>프린톤 디자인 스튜디오</span>
       <span><time datetime="{_iso(post["date"])}">{_date_ko(post["date"])}</time></span>
       <span>읽는 시간 약 {html.escape(post["reading_time"] or "8")}분</span>
     </div>
@@ -695,17 +636,17 @@ def render_article(post: dict, newer: dict | None, older: dict | None) -> str:
   </div>
 
   <div class="wrap">
-    <aside class="author-card" aria-label="저자 소개">
+    <aside class="author-card" aria-label="프린톤 소개">
       <div class="author-thumb">
-        <img src="/assets/hero-fabric-swatches.webp" alt="자개·연꽃 패턴 원단 샘플과 포토샵 작업 화면 — 프린톤 PRINTONE 김혜령" width="1200" height="1600" loading="lazy">
+        <img src="/assets/hero-fabric-swatches.webp" alt="자개·연꽃 패턴 원단 샘플과 포토샵 작업 화면 — 프린톤 PRINTONE" width="1200" height="1600" loading="lazy">
       </div>
       <div class="author-body">
-        <p class="eyebrow">About the author</p>
-        <h2>김혜령 <span>Helen Kim</span></h2>
-        <p class="author-role">김혜령 (Helen Kim) · 프린톤(PRINTONE) 대표 · 20년 경력 텍스타일 프린트 디자이너 (DTP·나염 도수분리, 리피트·컬러웨이, 민화 문양, 7,000점 아카이브)</p>
-        <p>2013년 '마루'로 시작해 2017년 '프린톤(PRINTONE)'으로 사명을 바꿨습니다. 중앙대학교 섬유공예 학사, 홍익대학교 색채학 석사. DTP 공장을 직접 운영한 경험으로 도수분리부터 원단별 칼라매칭까지 공장의 언어로 소통하며, 대면 근무 없이 비대면 글로벌 파트너십·원격 도안 의뢰·라이선싱으로 일합니다.</p>
+        <p class="eyebrow">About PRINTONE</p>
+        <h2>프린톤 <span>PRINTONE</span></h2>
+        <p class="author-role">프린톤(PRINTONE) · 2013년에 시작한 텍스타일 프린트 디자인 스튜디오 (DTP·나염 도수분리, 리피트·컬러웨이, 민화 문양, 7,000점 아카이브)</p>
+        <p>2013년 '마루'로 시작해 2017년 '프린톤(PRINTONE)'으로 사명을 바꿨습니다. DTP 공장을 직접 운영한 경험으로 도수분리부터 원단별 칼라매칭까지 공장의 언어로 소통하며, 대면 근무 없이 비대면 글로벌 파트너십·원격 도안 의뢰·라이선싱으로 일합니다.</p>
         <div class="author-links">
-          <a href="/profile/">프로필 보기 →</a>
+          <a href="/profile/">스튜디오 보기 →</a>
           <a href="/services/">서비스 보기 →</a>
           <a href="mailto:printonesurface@gmail.com">printonesurface@gmail.com</a>
         </div>
@@ -735,9 +676,9 @@ def render_article(post: dict, newer: dict | None, older: dict | None) -> str:
 # ---------------------------------------------------------------------------
 def render_journal_index(posts: list[dict]) -> str:
     url = f"{SITE}/journal/"
-    title_tag = "PRINTONE DESIGN JOURNAL | 프린톤 PRINTONE 김혜령의 텍스타일 프린트·서피스 패턴 칼럼"
+    title_tag = "PRINTONE DESIGN JOURNAL | 프린톤 PRINTONE의 텍스타일 프린트·서피스 패턴 칼럼"
     description = (
-        "프린톤(PRINTONE) 김혜령 (Helen Kim)이 쓰는 텍스타일 프린트·서피스 패턴 디자인 전문 칼럼. "
+        "프린톤(PRINTONE)의 텍스타일 프린트·서피스 패턴 디자인 전문 칼럼. "
         "AI 시안을 공장 납품용 생산 파일로 전환하는 AI-to-Mill 워크플로, 해외 브랜드와의 비대면 협업과 컬러웨이 기준, "
         "한국 민화 문양을 현대 서피스 패턴으로 재해석하는 방법을 다룹니다."
     )
@@ -764,7 +705,6 @@ def render_journal_index(posts: list[dict]) -> str:
 
     graph = [
         org_obj(),
-        person_obj(),
         blog_obj(),
         {
             "@type": "CollectionPage",
@@ -774,7 +714,7 @@ def render_journal_index(posts: list[dict]) -> str:
             "description": description,
             "inLanguage": "ko",
             "isPartOf": {"@id": SITE + "/journal/#blog"},
-            "author": {"@id": SITE + "/#person"},
+            "author": {"@id": SITE + "/#organization"},
         },
         {
             "@type": "ItemList",
@@ -799,7 +739,7 @@ def render_journal_index(posts: list[dict]) -> str:
         description=description,
         canonical=url,
         og_type="website",
-        keywords="PRINTONE DESIGN JOURNAL, 프린톤 저널, 김혜령, Helen Kim, 텍스타일 프린트, 서피스 패턴, AI-to-Mill, 리피트, 도수분리, 컬러웨이, 민화 문양",
+        keywords="PRINTONE DESIGN JOURNAL, 프린톤 저널, 텍스타일 프린트, 서피스 패턴, AI-to-Mill, 리피트, 도수분리, 컬러웨이, 민화 문양",
         alternates=[("ko", url), ("x-default", url)],
         jsonld=graph,
     )}
@@ -820,7 +760,7 @@ def render_journal_index(posts: list[dict]) -> str:
     <div class="wrap">
       <p class="eyebrow">PRINTONE DESIGN JOURNAL · 프린톤 디자인 저널</p>
       <h1>PRINTONE <em>DESIGN JOURNAL</em></h1>
-      <p class="hero-official">김혜령 (Helen Kim) · 프린톤(PRINTONE) 대표 · 20년 경력 텍스타일 프린트 디자이너가 쓰는 실무 칼럼</p>
+      <p class="hero-official">프린톤(PRINTONE) · 2013년에 시작한 텍스타일 프린트 디자인 스튜디오의 실무 칼럼</p>
       <p class="hero-sub">
         AI 시안을 공장 납품용 생산 파일로 바꾸는 AI-to-Mill 워크플로, 해외 브랜드와의 비대면 협업과 컬러웨이 설계 기준,
         한국 민화 문양을 현대 서피스 패턴으로 재해석하는 방법 — 현장에서 쓰는 기준과 순서를 그대로 정리합니다.
@@ -845,7 +785,7 @@ def render_journal_index(posts: list[dict]) -> str:
 {cards_html}
       </div>
       <p class="j-foot-note">
-        모든 글은 김혜령 (Helen Kim) · 프린톤(PRINTONE)이 직접 작성합니다. 인용 시 출처(PRINTONE 프린톤 / 김혜령 Helen Kim)와 원문 링크를 함께 표기해 주세요.
+        글을 인용하실 때는 출처(PRINTONE 프린톤)와 원문 링크를 함께 표기해 주세요.
         기사 주제 제안이나 협업 문의는 <a href="mailto:printonesurface@gmail.com">printonesurface@gmail.com</a>으로 보내 주세요.
       </p>
     </div>

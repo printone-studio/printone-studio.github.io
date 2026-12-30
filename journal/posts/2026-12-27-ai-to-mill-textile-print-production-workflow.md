@@ -1,6 +1,6 @@
 ---
 title: AI 시안을 공장 납품용 텍스타일 생산 파일로: 리피트·도수분리·컬러웨이 48시간 워크플로
-description: AI로 만든 패턴 시안이 공장에서 반려되는 이유는 그림이 아니라 생산 데이터입니다. 심리스 리핏 구조화, 도수 축소·도수분리, 팬톤 TCX 컬러웨이, 200~300dpi 생산 규격까지 — 프린톤(PRINTONE) 김혜령이 AI 시안을 공장 납품용 텍스타일 생산 파일로 전환하는 5단계 과정을 정리합니다.
+description: AI로 만든 패턴 시안이 공장에서 반려되는 이유는 그림이 아니라 생산 데이터입니다. 심리스 리핏 구조화, 도수 축소·도수분리, 팬톤 TCX 컬러웨이, 200~300dpi 생산 규격까지 — 프린톤(PRINTONE)이 AI 시안을 공장 납품용 텍스타일 생산 파일로 전환하는 5단계 과정을 정리합니다.
 date: 2026-12-27
 updated: 2026-12-27
 category: AI-to-Mill
@@ -120,10 +120,10 @@ AI 시안을 받으면 먼저 그림을 칭찬하지 않고 파일을 봅니다.
 
 AI는 이제 누구나 도안을 만들 수 있게 했습니다. 차이는 그 다음에 납니다. 누가 그 시안을 **공장이 바로 켤 수 있는 파일**로 만드는가입니다. 리핏을 구조화하고, 도수를 줄이고, 팬톤 TCX와 원단별 칼라매칭으로 색을 확정하는 이 90%의 과정이 20년 경력이 쓰이는 자리입니다.
 
-프린톤(PRINTONE)은 미드저니·AI 시안이나 무드보드를 받아 **48시간 내** 공장 납품용 생산 파일로 전환합니다. 의뢰는 이메일([printonesurface@gmail.com](mailto:printonesurface@gmail.com))이나 [LinkedIn 업무서비스](https://www.linkedin.com/services/page/994a52349386a5a3a9/)로 보내 주세요. 시안 파일과 함께 원단 종류, 프린트 방식, 원하는 시즌과 사이즈를 알려 주시면 더 정확한 방향을 드릴 수 있습니다.
+프린톤(PRINTONE)은 미드저니·AI 시안이나 무드보드를 받아 **48시간 내** 공장 납품용 생산 파일로 전환합니다. 의뢰는 이메일([printonesurface@gmail.com](mailto:printonesurface@gmail.com))로 보내 주세요. 시안 파일과 함께 원단 종류, 프린트 방식, 원하는 시즌과 사이즈를 알려 주시면 더 정확한 방향을 드릴 수 있습니다.
 
 ## English Summary
 
 **From AI mockups to mill-ready textile production files.** Generative AI can produce an attractive motif in minutes, but mills reject AI-generated patterns for one reason: the artwork is not production data. A printable textile file needs a seamless repeat, a spot-color count that matches the print method (digital DTP or screen printing), color defined in Pantone TCX with fabric-specific matching, and 200–300 dpi output resolution.
 
-At PRINTONE (프린톤), Helen Kim (김혜령) — a textile print designer with over 20 years of experience — turns AI mockups and mood boards into mill-ready files within 48 hours through a five-step process: (1) source audit, (2) seamless repeat engineering with 3×3 tiling checks, (3) spot-color reduction and separation, (4) Pantone TCX colorways and fabric-specific color matching, and (5) 200–300 dpi production delivery with a mill handoff checklist. AI generates the motif — roughly 10%. The remaining 90% is production engineering, and that is where two decades of factory-floor experience matter. Remote inquiries: [printonesurface@gmail.com](mailto:printonesurface@gmail.com) · [PRINTONE Services](/en/services/).
+PRINTONE (프린톤), a textile print design studio, turns AI mockups and mood boards into mill-ready files within 48 hours through a five-step process: (1) source audit, (2) seamless repeat engineering with 3×3 tiling checks, (3) spot-color reduction and separation, (4) Pantone TCX colorways and fabric-specific color matching, and (5) 200–300 dpi production delivery with a mill handoff checklist. AI generates the motif — roughly 10%. The remaining 90% is production engineering, and that is where two decades of factory-floor experience matter. Remote inquiries: [printonesurface@gmail.com](mailto:printonesurface@gmail.com) · [PRINTONE Services](/en/services/).

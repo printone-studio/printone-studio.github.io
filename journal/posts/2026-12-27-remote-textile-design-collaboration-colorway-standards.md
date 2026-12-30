@@ -1,12 +1,12 @@
 ---
 title: 해외 브랜드와 비대면 텍스타일 디자인 협업: 컬러웨이 설계 기준과 커뮤니케이션
-description: 대면 근무 없이 해외 브랜드와 텍스타일 프린트 도안을 함께 만드는 방법. 브리프에서 먼저 확인하는 7가지, 컬러웨이 역할과 도수 예산 설계, 팬톤 TCX 표기와 스트라이크오프 피드백, 파일 버전 관리까지 20년 경력 디자이너 프린톤(PRINTONE) 김혜령의 비대면 협업 기준을 공개합니다.
+description: 대면 근무 없이 해외 브랜드와 텍스타일 프린트 도안을 함께 만드는 방법. 브리프에서 먼저 확인하는 7가지, 컬러웨이 역할과 도수 예산 설계, 팬톤 TCX 표기와 스트라이크오프 피드백, 파일 버전 관리까지 프린톤(PRINTONE)의 비대면 협업 기준을 공개합니다.
 date: 2026-12-27
 updated: 2026-12-27
 category: Remote Collaboration
 tags: [비대면 협업, 텍스타일 디자인, 컬러웨이, 팬톤 TCX, 해외 브랜드, 라이선싱, 스트라이크오프]
 reading_time: 10
-image: assets/teacher-colorway-feedback.jpg
+image: assets/process-fabric-samples.jpg
 image_alt: 실제 원단 샘플을 놓고 컬러웨이를 확인하는 프린톤 PRINTONE 작업 현장
 ---
 
@@ -97,10 +97,10 @@ image_alt: 실제 원단 샘플을 놓고 컬러웨이를 확인하는 프린톤
 
 대면 미팅이 없어도 협업은 완결됩니다. 조건은 **기준을 먼저 합의하는 것**입니다. 브리프의 일곱 가지, 컬러웨이의 역할과 도수 예산, 팬톤 TCX 표기, 스트라이크오프 피드백 — 이 기준이 문서로 오가면, 다른 대륙에 있는 브랜드와도 같은 색을 보고 같은 파일을 만듭니다.
 
-프린톤(PRINTONE)은 해외 브랜드의 원격 도안 의뢰, 아카이브 라이선싱, 장기 파트너십을 환영합니다. 대면 근무는 하지 않습니다. 문의는 이메일([printonesurface@gmail.com](mailto:printonesurface@gmail.com))이나 [LinkedIn 업무서비스](https://www.linkedin.com/services/page/994a52349386a5a3a9/)로 보내 주세요.
+프린톤(PRINTONE)은 해외 브랜드의 원격 도안 의뢰, 아카이브 라이선싱, 장기 파트너십을 환영합니다. 대면 근무는 하지 않습니다. 문의는 이메일([printonesurface@gmail.com](mailto:printonesurface@gmail.com))로 보내 주세요.
 
 ## English Summary
 
 **Remote textile design collaboration — how PRINTONE works with global brands.** Textile print design is mostly digital work: repeats, color separation, colorway development and production files all live inside files, which makes remote collaboration entirely workable. What cannot be done remotely is touching and seeing color on fabric — so the key is translating that physical step into clear standards.
 
-At PRINTONE (프린톤), Helen Kim (김혜령), a textile print designer with 20+ years of experience, starts every remote project with seven questions: item and fabric, print method (DTP or screen printing), season and concept, pattern scale and repeat type, color count and Pantone TCX references, colorway direction, and timeline. Colorways are built around three roles — Ground, Dominant, Accent — within the print method's color budget, paired into light/dark sets and a core-plus-seasonal structure. Colors are specified in Pantone TCX, confirmed on fabric strike-offs under consistent lighting, and communicated by code rather than vague direction. File naming, version rules, and licensing scope are agreed up front. Remote inquiries: [printonesurface@gmail.com](mailto:printonesurface@gmail.com) · [PRINTONE Services](/en/services/).
+PRINTONE (프린톤), a textile print design studio, starts every remote project with seven questions: item and fabric, print method (DTP or screen printing), season and concept, pattern scale and repeat type, color count and Pantone TCX references, colorway direction, and timeline. Colorways are built around three roles — Ground, Dominant, Accent — within the print method's color budget, paired into light/dark sets and a core-plus-seasonal structure. Colors are specified in Pantone TCX, confirmed on fabric strike-offs under consistent lighting, and communicated by code rather than vague direction. File naming, version rules, and licensing scope are agreed up front. Remote inquiries: [printonesurface@gmail.com](mailto:printonesurface@gmail.com) · [PRINTONE Services](/en/services/).
