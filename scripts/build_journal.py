@@ -93,6 +93,7 @@ NAV_EN = [
     ("/", "Home", "home"),
     ("/en/profile/", "Profile", "profile"),
     ("/en/services/", "Services", "services"),
+    ("/en/report/", "Pattern Report", "report"),
     ("/journal/", "Journal", "journal"),
     ("/course.html", "Academy", "academy"),
     ("mailto:colorosah@gmail.com", "Contact", "contact"),
@@ -890,7 +891,8 @@ def build_sitemap(posts: list[dict]) -> str:
         )
 
     add("/", {"ko": "/", "x-default": "/"}, _git_lastmod("index.html"), "weekly", "1.0")
-    add("/report/", {"ko": "/report/", "x-default": "/report/"}, _git_lastmod("report/index.html"), "monthly", "0.9")
+    add("/report/", {"ko": "/report/", "en": "/en/report/", "x-default": "/report/"}, _git_lastmod("report/index.html"), "monthly", "0.9")
+    add("/en/report/", {"ko": "/report/", "en": "/en/report/", "x-default": "/report/"}, _git_lastmod("en/report/index.html"), "monthly", "0.9")
     add("/course.html", {"ko": "/course.html", "x-default": "/course.html"}, _git_lastmod("course.html"), "weekly", "0.8")
     add(
         "/profile/",
